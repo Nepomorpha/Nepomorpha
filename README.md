@@ -1,3 +1,5 @@
+![img](images/banner.png)
+
 
 Hi, I’m Yehor, Genomics Student
 
