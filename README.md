@@ -1,4 +1,4 @@
-![img](images/banner.png)
+<img src="IMG_2226.png" width="100%">
 
 
 Hi, I’m Yehor, Genomics Student
