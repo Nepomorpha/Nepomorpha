@@ -1,4 +1,6 @@
-<img src="IMG_2226.png" width="100%">
+<p align="center">
+  <img src="IMG_2226.png" width="600">
+</p>
 
 
 Hi, I’m Yehor, Genomics Student
