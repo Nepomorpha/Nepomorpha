@@ -17,7 +17,9 @@ I love Cnidarians and am genuinely interested in all research related to them!
 ## Articles/preprints
 - [**preprint**] [Genome expansions and regulatory contact entanglement help preserve ancestral metazoan synteny](https://doi.org/10.64898/2026.04.14.717158)
 
-## Repos 
+## Software
+- [**SynSlug**](https://github.com/Nepomorpha/SynSlug): simple software for plotting ribbon plots to explore synteny ([DOI](https://doi.org/10.5281/zenodo.24295463))
+
 
 ---
 # Links
